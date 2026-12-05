@@ -33,6 +33,10 @@ a[href] {
     color: inherit;
 }
 
+img{
+  width: 100%;
+}
+
 body>header {
     display: inline;
 }
@@ -95,6 +99,6 @@ nav li>a:hover {
     background-color: #060606;
 }
 
-article#galeri{
+section#galeri{
   background-color: black;
 }
