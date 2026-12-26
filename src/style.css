@@ -15,7 +15,13 @@ img {
 
 body {
     background-color: #f0f0f0;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: 'Barlow', Verdana, sans-serif;
+}
+
+h1,
+h2,
+h3 {
+    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
 }
 
 body>header {
@@ -39,7 +45,7 @@ body>header {
 
 .navbar>ul {
     display: flex;
-    font-size: 14px;
+    font-size: 18px;
     list-style: none;
     gap: 25px;
 }
@@ -92,7 +98,7 @@ section:not(#featured) {
 
 .hero-title h1 {
     font-size: 60px;
-    letter-spacing: 4px;
+    letter-spacing: 1px;
 }
 
 .hero-title p {
@@ -119,7 +125,7 @@ section:not(#featured) {
     font-size: 22px;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 2px;
+    letter-spacing: 1px;
     padding-left: 12px;
 }
 
@@ -224,7 +230,7 @@ section:not(#featured) {
 }
 
 .product-card-title {
-    font-size: 15px;
+    font-size: 18px;
     font-weight: 700;
     margin-bottom: 4px;
 }
