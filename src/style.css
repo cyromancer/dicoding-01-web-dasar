@@ -15,13 +15,7 @@ img {
 
 body {
     background-color: #f0f0f0;
-    font-family: 'Barlow', Verdana, sans-serif;
-}
-
-h1,
-h2,
-h3 {
-    font-family: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 body>header {
@@ -45,7 +39,7 @@ body>header {
 
 .navbar>ul {
     display: flex;
-    font-size: 18px;
+    font-size: 14px;
     list-style: none;
     gap: 25px;
 }
@@ -69,13 +63,13 @@ body>header {
     border-bottom-color: #d71920;
 }
 
-section:not(#featured) {
+section:not(#home) {
     padding: 20px 15px;
 }
 
 
 
-#featured {
+#home {
     width: 100%;
     position: relative;
 }
@@ -98,7 +92,7 @@ section:not(#featured) {
 
 .hero-title h1 {
     font-size: 60px;
-    letter-spacing: 1px;
+    letter-spacing: 4px;
 }
 
 .hero-title p {
@@ -107,7 +101,7 @@ section:not(#featured) {
     padding: 10px 0;
 }
 
-#featured>img {
+#home>img {
     display: block;
     width: 100%;
     min-height: 220px;
@@ -125,7 +119,7 @@ section:not(#featured) {
     font-size: 22px;
     font-weight: 800;
     text-transform: uppercase;
-    letter-spacing: 1px;
+    letter-spacing: 2px;
     padding-left: 12px;
 }
 
@@ -230,7 +224,7 @@ section:not(#featured) {
 }
 
 .product-card-title {
-    font-size: 18px;
+    font-size: 15px;
     font-weight: 700;
     margin-bottom: 4px;
 }
@@ -259,7 +253,9 @@ section:not(#featured) {
 }
 
 .filter-item {
-    display: block;
+    display: flex;
+    align-items: center;
+    gap: 10px;
     padding: 10px 0;
     color: black;
     font-size: 14px;
@@ -268,6 +264,12 @@ section:not(#featured) {
 .filter-list li {
     list-style: none;
     padding: 10px 0;
+}
+
+.filter-logo {
+    flex-shrink: 0;
+    width: 32px;
+    height: 32px;
 }
 
 .filter-group {
