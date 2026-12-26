@@ -4,294 +4,215 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description"
-        content="Cerita dan galeri mobil balap ikonik Group C, Group 5, dan BTCC, dari prototipe ketahanan hingga mobil touring Inggris.">
-    <title>Balalapan | Ikon Group C, Group 5 &amp; BTCC</title>
-    <link rel="stylesheet" href="assets/style/style.css">
+    <title>Project Submission - Dicoding</title>
+    <link rel="stylesheet" href="src/style.css">
 </head>
 
 <body>
-    <header id="navigasi">
-        <div class="jumbotron">
-            <h1>Balalapan</h1>
-        </div>
-        <nav>
-            <ul>
-                <li><a href="#home">Beranda</a></li>
-                <li><a href="#cerita">Cerita</a></li>
-                <li><a href="#galeri">Galeri</a></li>
+    <header>
+        <nav class="navbar">
+            <img src="images/logo/raceroom-logo-putih.webp" alt="RaceRoom" class="nav-logo">
+            <button class="menu-toggle" id="menu-btn">&#9776;</button>
+
+            <ul id="nav-links">
+                <li><a href="#featured">Home</a></li>
+                <li><a href="#recomend">Promosi</a></li>
+                <li><a href="#bundel">Produk</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <div id="home">
-            <img src="assets/images/porsche-962c.jpg"
-                alt="Porsche 962C Trust Racing nomor 99 sedang melaju di lintasan Le Mans Classic" width="800">
-            <!-- <h2>Satu Semangat Balap</h2>
-            <p>
-                Kenali kisah, bentuk dan warna, ikon lintasan era 80s-90s.
-            </p> -->
-        </div>
+        <section id="featured">
+            <img src="images/banner/promo/kompetisi-2602.webp" alt="Promo kompetisi" width="2709" height="663"
+                fetchpriority="high">
+            <div class="hero-title">
+                <h1>Rumah Bagi Sim Racer</h1>
+                <p>Dari Berbagai Era</p>
+            </div>
+        </section>
 
-        <section id="cerita">
-            <header>
-                <h2>Cerita dari Lintasan</h2>
+        <section id="recomend">
+            <header class="section-header">
+                <h2>Lengkapi Koleksi</h2>
             </header>
-            <article>
-                <header>
-                    <figure>
-                        <img src="assets/images/mazda-787b.jpg"
-                            alt="Mazda 787B nomor 55 berlivery Renown oranye-hijau saat demonstrasi di Sirkuit Suzuka"
-                            width="600" loading="lazy" decoding="async">
-                        <figcaption>Mazda 787B — demonstrasi di Sirkuit Suzuka pada 2012.</figcaption>
-                    </figure>
-                    <h3>Mazda 787B: Empat Rotor yang Menulis Sejarah Le Mans</h3>
-                    <h4>
-                        Group C &bull; Le Mans 1991
-                    </h4>
-                </header>
-                <p>
-                    Dengan mesin rotary R26B empat rotor dan livery oranye-hijau, Mazda 787B punya identitas
-                    yang langsung dikenali. Pada 1991, mobil nomor 55 yang dikendarai Volker Weidler,
-                    Johnny Herbert, dan Bertrand Gachot membawa Mazda menjadi pabrikan Jepang pertama
-                    yang meraih kemenangan keseluruhan di 24 Hours of Le Mans.
-                </p>
-                <a href="https://www.mazda.com/en/experience/mspr/motorsports/lemans/">Kisah Mazda 787B di Le Mans
-                    &rarr;</a>
-            </article>
-            <article>
-                <header>
-                    <figure>
-                        <img src="assets/images/porsche-935.jpg"
-                            alt="Porsche 935 merah nomor 70 sedang melaju di lintasan Goodwood" width="600"
-                            loading="lazy" decoding="async">
-                        <figcaption>Porsche 935 — melaju di Goodwood Festival of Speed 2018.</figcaption>
-                    </figure>
-                    <h3>Porsche 935: Ketika Siluet 911 Berubah Menjadi Monster Turbo</h3>
-                    <h4>
-                        Group 5 &bull; Era Turbo
-                    </h4>
-                </header>
-                <p>
-                    Porsche 935 memperlihatkan betapa jauh mobil berbasis produksi bisa dikembangkan dalam
-                    regulasi Group 5. Fender melebar, hidung merendah, dan sayap besar mengubah wajah 911
-                    menjadi mesin balap yang agresif. Keluarga 935 melahirkan banyak evolusi, termasuk
-                    Kremer 935 K3 yang meraih kemenangan keseluruhan Le Mans pada 1979.
-                </p>
-                <a href="https://en.wikipedia.org/wiki/Porsche_935">Kenali keluarga Porsche 935 &rarr;</a>
-            </article>
-            <article>
-                <header>
-                    <figure>
-                        <img src="assets/images/bmw-320-turbo.jpg"
-                            alt="BMW 320i Group 5 oranye berlivery Jägermeister di lintasan Nürburgring pada 1979"
-                            width="600" loading="lazy" decoding="async">
-                        <figcaption>BMW 320i Group 5 — berlaga di 1000 km Nürburgring 1979.</figcaption>
-                    </figure>
-                    <h3>BMW 320 Group 5: Si Mungil Berbodi Lebar dari Lintasan</h3>
-                    <h4>
-                        Group 5 &bull; Teknologi Turbo BMW
-                    </h4>
-                </header>
-                <p>
-                    Di balik garis atap BMW Seri 3 generasi E21, 320 Turbo menyimpan karakter yang jauh
-                    berbeda dari mobil jalan raya. Fender mengembang dan spoiler depan besar menjadikannya
-                    salah satu bentuk paling khas Group 5. Keluarga 320 Group 5 mencakup pengembangan
-                    mesin empat silinder tanpa turbo maupun varian turbo. Foto ini memperlihatkan
-                    mobil Eckhard Schimpf dan Georg Bürger saat berlaga di Nürburgring pada 1979.
-                </p>
-                <a href="https://www.bmwgroup-classic.com/en/company/museum/touring-cars/popup/320-turbo.html">Kenali
-                    pengembangan varian BMW 320 Turbo &rarr;</a>
-            </article>
-            <article>
-                <header>
-                    <figure>
-                        <img src="assets/images/berita-1.jpg"
-                            alt="Nissan Primera nomor 23 milik Anthony Reid dengan livery putih, merah, dan biru sedang melaju di lintasan"
-                            width="600" loading="lazy" decoding="async">
-                        <figcaption>Nissan Primera — sedan Super Touring nomor 23 yang dikendarai Anthony Reid.
+            <div class="recomend-list">
+                <article class="article-card">
+                    <figure class="featured-img">
+                        <img src="images/banner/promo/banner-5.webp" width="350" height="350"
+                            alt="SPA Francochamp - 1995" />
+                        <figcaption>
+                            SPA Francochamp - 1995
                         </figcaption>
                     </figure>
-                    <h3>Nissan Primera: Sedan Keluarga yang Menjadi Ikon Super Touring</h3>
-                    <h4>
-                        Mobil Touring &bull; Era Super Touring 1990-an
-                    </h4>
-                </header>
-                <p>
-                    Nissan Primera membawa bentuk sedan keluarga ke persaingan sengit balap touring.
-                    Generasi P10 dan P11 ikut meramaikan lintasan pada era Super Touring, ketika sedan
-                    empat pintu bermesin dua liter menjadi pusat perhatian. Puncak kisah Primera di BTCC
-                    datang pada 1999, saat Primera GT generasi P11 meraih gelar juara dengan mesin
-                    SR20DE yang dikembangkan hingga menghasilkan sekitar 300 PS.
-                </p>
-                <a href="https://www.nissan-global.com/EN/HERITAGE_COLLECTION/Primera_GT.html">Kenali Nissan Primera GT
-                    di BTCC &rarr;</a>
-            </article>
-
+                </article>
+                <article class="article-card">
+                    <figure class="featured-img">
+                        <img src="images/banner/promo/banner-6.webp" width="350" height="350" alt="DTM 2026 Car Pack" />
+                        <figcaption>
+                            DTM 2026 Car Pack
+                        </figcaption>
+                    </figure>
+                </article>
+                <article class="article-card">
+                    <figure class="featured-img">
+                        <img src="images/banner/promo/banner-4.webp" width="350" height="350"
+                            alt="Raceroom Supertouring Cup" />
+                        <figcaption>
+                            Raceroom Supertouring Cup
+                        </figcaption>
+                    </figure>
+                </article>
+            </div>
         </section>
 
-        <section id="galeri">
-            <header>
-                <h2>Galeri Ikon Balap</h2>
-            </header>
-            <p>Enam mobil dari Group C, Group 5, dan British Touring Car Championship (BTCC), dari prototipe ketahanan
-                hingga mobil touring Inggris.</p>
-            <figure>
-                <img src="assets/images/porsche-962c-rothmans-1986.jpg"
-                    alt="Porsche 962C Rothmans nomor 1 yang dikendarai Derek Bell sedang melaju di Le Mans pada 1986"
-                    width="600" loading="lazy" decoding="async">
-                <figcaption><strong>Porsche 962C &bull; Group C.</strong> Mobil Rothmans nomor 1 melaju di Le Mans 1986
-                    dengan livery biru-putih yang khas.</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/images/sauber-c9-goodwood-2014.jpg"
-                    alt="Sauber-Mercedes C9 perak nomor 61 dilihat dari depan-samping dengan seluruh bodi terlihat saat melaju di Goodwood"
-                    width="600" loading="lazy" decoding="async">
-                <figcaption><strong>Sauber-Mercedes C9 &bull; Group C.</strong> Mobil perak nomor 61 melaju di Goodwood
-                    Festival of Speed 2014.</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/images/lancia-brands-hatch-1979.jpg"
-                    alt="Lancia Beta Montecarlo Turbo merah-hitam nomor 31 sedang menikung dalam balapan 6 Hours of Brands Hatch 1979"
-                    width="600" loading="lazy" decoding="async">
-                <figcaption><strong>Lancia Beta Montecarlo Turbo &bull; Group 5.</strong> Mobil merah-hitam nomor 31
-                    beraksi di 6 Hours of Brands Hatch 1979.</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/images/galeri-1.jpg"
-                    alt="Peugeot 406 BTCC nomor 11 berlivery Ultron hijau-emas melintasi kerb di lintasan" width="600"
-                    loading="lazy" decoding="async">
-                <figcaption><strong>Peugeot 406 &bull; BTCC.</strong> Livery Ultron hijau-emas menghiasi mobil nomor 11
-                    saat melintasi kerb.</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/images/galeri-2.jpeg"
-                    alt="Ford Mondeo BTCC nomor 12 berlivery Rapid Fit biru-kuning sedang melaju di lintasan"
-                    width="600" loading="lazy" decoding="async">
-                <figcaption><strong>Ford Mondeo &bull; BTCC.</strong> Mobil nomor 12 membawa warna biru-kuning Rapid Fit
-                    ke lintasan balap touring Inggris.</figcaption>
-            </figure>
-            <figure>
-                <img src="assets/images/galeri-3.jpg"
-                    alt="Volvo 850 Estate BTCC nomor 14 berwarna biru-putih dengan bodi station wagon" width="600"
-                    loading="lazy" decoding="async">
-                <figcaption><strong>Volvo 850 Estate &bull; BTCC.</strong> Nomor 14 tampil dengan bodi station wagon dan
-                    livery biru-putih yang mudah dikenali.</figcaption>
-            </figure>
-        </section>
-
-        <!-- ASIDE -->
-        <aside id="info">
-            <!-- Informasi Tambahan -->
-            <article>
-                <table>
-                    <caption>
-                        Enam Ikon Group C dan Group 5
-                    </caption>
-                    <thead>
-                        <tr>
-                            <th scope="col">Mobil</th>
-                            <th scope="col">Kelas</th>
-                            <th scope="col">Pabrikan</th>
-                            <th scope="col">Ciri Khas</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row">Mazda 787B</th>
-                            <td>Group C</td>
-                            <td>Mazda</td>
-                            <td>Rotary empat rotor, livery Renown</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Porsche 962C</th>
-                            <td>Group C</td>
-                            <td>Porsche</td>
-                            <td>Prototipe rendah, aerodinamika ground effect</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Sauber-Mercedes C9</th>
-                            <td>Group C</td>
-                            <td>Sauber-Mercedes</td>
-                            <td>V8 turbo, livery AEG dan Silver Arrows</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Porsche 935</th>
-                            <td>Group 5</td>
-                            <td>Porsche</td>
-                            <td>Siluet 911, fender lebar, mesin turbo</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">BMW 320 Group 5</th>
-                            <td>Group 5</td>
-                            <td>BMW</td>
-                            <td>Siluet E21, fender lebar, spoiler besar</td>
-                        </tr>
-                        <tr>
-                            <th scope="row">Lancia Beta Montecarlo Turbo</th>
-                            <td>Group 5</td>
-                            <td>Lancia</td>
-                            <td>Mesin tengah turbo, bodi siluet Italia</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </article>
-            
-            <!-- Profil -->
-            <article>
-                <header>
-                    <h2>Nama</h2>
+        <div class="catalog">
+            <section id="bundel" class="catalog-products">
+                <header class="section-header">
+                    <h2>Produk</h2>
                 </header>
-                <table>
-                    <tr>
-                        <th scope="row">Tempat Tanggal Lahir</th>
-                        <td>Tempat, D-M-Y</td>
-                    </tr>
-                    <tr>
-                        <th scope="row">Alamat</th>
-                        <td>Alamat Rumah</td>
-                    </tr>
-                </table>
-            </article>
 
+                <div class="product-list">
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/dtm-2026/ford-mustang-gt3-evo-dtm.webp" alt="Ford Mustang GT3">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Ford Mustang GT3</h3>
+                            <p class="product-card-category">DTM 2026</p>
+                        </div>
+                    </article>
 
-        </aside>
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/gt3/bmw-m4-gt3.webp" alt="BMW M4 GT3">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">BMW M4 GT3</h3>
+                            <p class="product-card-category">GT3</p>
+                        </div>
+                    </article>
 
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/gt3/ferrari-488-gt3-evo-2020.webp" alt="Ferrari 488 GT3 Evo 2020">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Ferrari 488 GT3 Evo 2020</h3>
+                            <p class="product-card-category">GT3</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/gt3/mclaren-720s-gt3.webp" alt="McLaren 720S GT3">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">McLaren 720S GT3</h3>
+                            <p class="product-card-category">GT3</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/dtm-2026/bmw-m4-gt3-evo-dtm.webp" alt="BMW M4 GT3 Evo DTM">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">BMW M4 GT3 Evo</h3>
+                            <p class="product-card-category">DTM 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/dtm-2026/porsche-911-gt3-r-992-2-dtm.webp"
+                                alt="Porsche 911 GT3 R DTM">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Porsche 911 GT3 R (992.2)</h3>
+                            <p class="product-card-category">DTM 2026</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/dtm-2013/audi-rs-5-dtm.webp" alt="Audi RS 5 DTM">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Audi RS 5 DTM</h3>
+                            <p class="product-card-category">DTM 2013</p>
+                        </div>
+                    </article>
+
+                    <article class="product-card">
+                        <figure class="product-card-image">
+                            <img src="images/mobil/dtm-1992/mercedes-190e-evo-ii-dtm.webp"
+                                alt="Mercedes 190E Evo II DTM">
+                        </figure>
+                        <div class="product-card-body">
+                            <h3 class="product-card-title">Mercedes 190E Evo II</h3>
+                            <p class="product-card-category">DTM 1992</p>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <aside class="catalog-filter">
+                <header class="section-header">
+                    <h2>Filter</h2>
+                </header>
+
+                <div class="filter-group">
+                    <h3 class="filter-group-title">Jenis</h3>
+                    <ul class="filter-list">
+                        <li class="filter-item">Mobil</li>
+                        <li class="filter-item">Sirkuit</li>
+                    </ul>
+                </div>
+
+                <div class="filter-group">
+                    <h3 class="filter-group-title">Kategori</h3>
+                    <ul class="filter-list">
+                        <li class="filter-item">Semua</li>
+                        <li class="filter-item">GT3</li>
+                        <li class="filter-item">DTM 2026</li>
+                        <li class="filter-item">DTM 2013</li>
+                        <li class="filter-item">DTM 1992</li>
+                    </ul>
+                </div>
+            </aside>
+        </div>
     </main>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2026 Balalapan. Cerita ikon Group C, Group 5, dan BTCC.</p>
-        <details>
-            <summary>Sumber dan Lisensi Foto</summary>
-            <p>Sumber dan lisensi foto yang tersedia dicantumkan di bawah. Hak cipta tetap milik fotografer
-                masing-masing.</p>
-            <ul>
-                <li><a href="https://commons.wikimedia.org/wiki/File:787B.jpg">Mazda 787B</a> &mdash; Wakadoshiyori; <a
-                        href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</li>
-                <li><a
-                        href="https://commons.wikimedia.org/wiki/File:Porsche_962C_-_Trust_Racing_Team_-_2016_Le_Mans_Classic.jpg">Porsche
-                        962C (beranda)</a> &mdash; David Merrett; <a
-                        href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>.</li>
-                <li><a href="https://commons.wikimedia.org/wiki/File:1986-Porsche.jpg">Porsche 962C Rothmans
-                        (galeri)</a> &mdash; Malcolm Parker; <a
-                        href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Ukuran diperkecil.</li>
-                <li><a href="https://commons.wikimedia.org/wiki/File:Sauber_C9_at_Goodwood_2014_002.jpg">Sauber-Mercedes
-                        C9, Goodwood 2014</a> &mdash; Edvvc; <a href="https://creativecommons.org/licenses/by/2.0">CC BY
-                        2.0</a>.</li>
-                <li><a href="https://commons.wikimedia.org/wiki/File:Porsche_935_(43273968344).jpg">Porsche 935</a>
-                    &mdash; Neil; <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>.</li>
-                <li><a href="https://commons.wikimedia.org/wiki/File:1979_1000km_NR_017.jpg">BMW 320i Group 5</a>
-                    &mdash; Ringbook; <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>.</li>
-                <li><a
-                        href="https://commons.wikimedia.org/wiki/File:Lancia_Beta_Montecarlo_Turbo_Brands_Hatch_1979_(11309140213).jpg">Lancia
-                        Beta Montecarlo Turbo, Brands Hatch 1979</a> &mdash; john pease; <a
-                        href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a>. Ukuran diperkecil.</li>
-            </ul>
-        </details>
+    <footer id="tentang">
+        <div class="footer-content">
+            <div class="footer-profile">
+                <figure class="profile-photo">
+                    <img src="images/profil.webp" alt="Foto profil" width="80" height="80">
+                </figure>
+                <address>
+                    <p class="profile-name">Hisnan Faudan Azmia</p>
+                    <p><a href="mailto:hisnan.008@gmail.com">hisnan.008@gmail.com</a></p>
+                </address>
+            </div>
+            <div class="info">
+                <p>
+                    Semua konten yang ada di project ini diambil dari Halaman Toko In Game
+                </p>
+                <a href="https://store.raceroom.com" target="_blank" rel="noopener">Raceroom Store</a>
+            </div>
+        </div>
+        <p class="footer-copy">Project Submission Dicoding &copy; 2026</p>
     </footer>
 
+    <script>
+        const menuBtn = document.getElementById('menu-btn');
+        const navLinks = document.getElementById('nav-links');
+
+        menuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+        });
+    </script>
 </body>
 
 </html>
